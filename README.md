@@ -6,9 +6,6 @@
 
 ### Your Little Knowledge Vault.
 
-
-<div align="center">
-
 **Save Ideas. Links & Knowledge — In One Place.**
 
 A personal knowledge bookmark app developed by **eateggslab**.
@@ -118,7 +115,7 @@ EggMemo is designed with a local-first approach to personal knowledge storage.
 
 For details about data handling, permissions, and privacy practices, please read the Privacy Policy.
 
-👉 **[Read our Privacy Policy]([YOUR_PRIVACY_POLICY_URL](https://eateggsai.blogspot.com/2026/11/hide-blogger-page-title-if-theme.html))**
+👉 **[Read our Privacy Policy]([YOUR_PRIVACY_POLICY_URL](https://eateggsai.blogspot.com/2026/11/hide-blogger-page-title-if-theme.html)**
 
 ## 📄 License
 
