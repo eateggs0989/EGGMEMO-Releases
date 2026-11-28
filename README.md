@@ -62,7 +62,7 @@ See the [`LICENSE`](LICENSE) file for details.
 
 ## 👨‍💻 Developer
 
-**eateggslab — Egg Studio**
+**eateggslab — eateggsStudio**
 
 Building apps, software, and experimental AI projects.
 
