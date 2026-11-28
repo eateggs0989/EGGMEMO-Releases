@@ -6,6 +6,9 @@
 
 ### Your Little Knowledge Vault.
 
+
+<div align="center">
+
 **Save Ideas. Links & Knowledge — In One Place.**
 
 A personal knowledge bookmark app developed by **eateggslab**.
